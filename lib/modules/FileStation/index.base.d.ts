@@ -1,0 +1,58 @@
+/**
+ * reference :https://global.download.synology.com/download/Document/Software/DeveloperGuide/Package/FileStation/All/enu/Synology_File_Station_API_Guide.pdf
+ */
+import { getInfo } from "./Info.js";
+import { getFileList, getShareFileList, getVirtualFolderList } from "./List.js";
+import { addFavorite, deleteFavorite, getFavoriteList, clearBrokenFavorite, editFavorite } from "./Favorite.js";
+import { startSearch, stopSearch, getSearchList, cleanSearch } from "./Search.js";
+import { createFolder } from "./CreateFolder.js";
+import { getDownloadFile } from "./Download.js";
+import { stopDeleteFile, startDeleteFile, getDeleteFileStatus } from "./Delete.js";
+import { getThumbUrl } from "./Thumb.js";
+import { startDirSizeCalc, stopDirSizeCalc, getDirSizeCalcStatus } from "./DirSize.js";
+import { startMD5Calc, stopMD5Calc, getMD5CalcStatus } from "./MD5.js";
+import { checkPermission } from "./CheckPermission.js";
+import { rename } from "./Rename.js";
+import { startCopyMove, getCopyMoveStatus, stopCopyMove } from "./CopyMove.js";
+import { getSharingInfo, getSharingList, createSharingLink, deleteSharingLink, editSharingLink, clearInvalidSharingLink } from "./Sharing.js";
+import { getBackgroundTaskList, clearFinishedBackgroundTasks } from "./BackgroundTask.js";
+export declare const METHODS: {
+    getInfo: typeof getInfo;
+    getFileList: typeof getFileList;
+    getShareFileList: typeof getShareFileList;
+    getVirtualFolderList: typeof getVirtualFolderList;
+    getFavoriteList: typeof getFavoriteList;
+    addFavorite: typeof addFavorite;
+    deleteFavorite: typeof deleteFavorite;
+    editFavorite: typeof editFavorite;
+    clearBrokenFavorite: typeof clearBrokenFavorite;
+    startSearch: typeof startSearch;
+    stopSearch: typeof stopSearch;
+    getSearchList: typeof getSearchList;
+    cleanSearch: typeof cleanSearch;
+    createFolder: typeof createFolder;
+    getDownloadFile: typeof getDownloadFile;
+    stopDeleteFile: typeof stopDeleteFile;
+    startDeleteFile: typeof startDeleteFile;
+    getDeleteFileStatus: typeof getDeleteFileStatus;
+    getThumbUrl: typeof getThumbUrl;
+    startDirSizeCalc: typeof startDirSizeCalc;
+    stopDirSizeCalc: typeof stopDirSizeCalc;
+    getDirSizeCalcStatus: typeof getDirSizeCalcStatus;
+    startMD5Calc: typeof startMD5Calc;
+    getMD5CalcStatus: typeof getMD5CalcStatus;
+    stopMD5Calc: typeof stopMD5Calc;
+    checkPermission: typeof checkPermission;
+    rename: typeof rename;
+    clearFinishedBackgroundTasks: typeof clearFinishedBackgroundTasks;
+    getBackgroundTaskList: typeof getBackgroundTaskList;
+    getSharingInfo: typeof getSharingInfo;
+    getSharingList: typeof getSharingList;
+    createSharingLink: typeof createSharingLink;
+    deleteSharingLink: typeof deleteSharingLink;
+    editSharingLink: typeof editSharingLink;
+    clearInvalidSharingLink: typeof clearInvalidSharingLink;
+    startCopyMove: typeof startCopyMove;
+    getCopyMoveStatus: typeof getCopyMoveStatus;
+    stopCopyMove: typeof stopCopyMove;
+};

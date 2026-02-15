@@ -1,4 +1,4 @@
-lib
+
 node_modules
 .env.test
 pnpm-debug.log*
